@@ -353,3 +353,5 @@ The curated **Gold** and **Silver** Delta tables in Databricks feed directly int
 - [ ] **Ticker-Level Entity Extraction:** Expand from general market news to company-specific ticker feeds (e.g., `AAPL`, `TSLA`, `MSFT`) using NER or Finnhub company-news endpoints.
 - [ ] **Advanced Transformer NLP:** Upgrade from VADER to fine-tuned Financial LLMs/Transformers (e.g., **FinBERT**) via Pandas UDFs for domain-specific financial sentiment precision.
 
+https://github.com/sdfbk/Latest_News_Analytics/blob/main/Upgrade_Latest_News_Analytics(Databrics%20Project)/Databricks_Medallion_Market_Sentiment_BI.png
+
